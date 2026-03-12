@@ -1,0 +1,6 @@
+transformers>=4.51.0
+accelerate
+bitsandbytes
+torch
+gradio>=5.0.0
+tqdm
